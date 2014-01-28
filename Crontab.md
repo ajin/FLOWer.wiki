@@ -3,8 +3,8 @@ The Crontab is FLOWer internal time-based scheduler that executes pre-defined ac
 
 |COLUMN | Definition |
 |-------------|-------------|
-| CLASS_ID | type of cron |
-| OBJECT_ID | Unique identifier of the |
+| CLASS_ID | Reference to the [BASECLASS] (BASECLASS) table. Default the CLASS_NAME is  _cron_ |
+| OBJECT_ID | Unique identifier of the cronjob |
 | DUE_AT | The due date and time |
 | TYPE | |
 | STATUS | So far only only available status are 0, 1 and 2 |
