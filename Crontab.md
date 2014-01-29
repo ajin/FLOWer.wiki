@@ -1,5 +1,6 @@
-# Definition 
 The Crontab is FLOWer internal time-based scheduler that executes pre-defined activities (eg. force completion) at specific dates and times. 
+
+It has been stated by Perceptive Support Case 00712886 (personal communication, January 29, 2014) that once FLOWer service has started, FLOWer daemon (FLOWD) will store the cronjobs from the database into its memory. At this moment, the database will be severed only as a backup mechanism. Any changes on the database will only be affected once the flower server has restarted. It is advisable that removing records from the database only take place once the server has stopped.
 
 |COLUMN | Definition |
 |-------------|-------------|
