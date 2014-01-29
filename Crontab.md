@@ -1,10 +1,12 @@
 The Crontab is FLOWer internal time-based scheduler that executes pre-defined activities (eg. force completion) at specific dates and times. 
 
 # Behavior
-It has been stated by Perceptive Support Case 00712886 (personal communication, January 29, 2014) that once FLOWer service has started, FLOWer daemon ([FLOWD](FLOWD)) will store the cronjobs from the database into its memory. At this moment, the database will be severed only as a backup mechanism. Any changes on the database will only be affected once the flower server has restarted. It is advisable that removing records from the database only take place once the server has stopped.
+It has been stated by Perceptive Support Case 00712886 (personal communication, January 29, 2014) that once FLOWer service has started, FLOWer daemon ([FLOWD](FLOWD)) will store the cronjobs from the database into its memory. At this moment, the `crontab` table in FLOWer database will be severed only as a backup mechanism. Any changes on the database will only be affected once the flower server has restarted. It is advisable that removing records from the database only take place once the server has stopped.
+
+The FLOWer deamon will automatically select the earliest due date from the `crontab` table. See [Link-name2](#Configuration) for the selection query.   
 
 # Configuration
-Crontab configuration settings are within a file called _etc/flowrc_. These descriptions are taken from _ServerGuide.pdf_ manual.
+Crontab configuration settings are within a file called `etc/flowrc`. These descriptions are taken from `ServerGuide.pdf` manual.
 
 |Section      | Definition  |
 |-------------|-------------|
