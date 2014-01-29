@@ -3,7 +3,7 @@ The Crontab is FLOWer internal time-based scheduler that executes pre-defined ac
 # Behavior
 It has been stated by Perceptive Support Case 00712886 (personal communication, January 29, 2014) that once FLOWer service has started, FLOWer daemon ([FLOWD](FLOWD)) will store the cronjobs from the database into its memory. At this moment, the `crontab` table in FLOWer database will be severed only as a backup mechanism. Any changes on the database will only be affected once the flower server has restarted. It is advisable that removing records from the database only take place once the server has stopped.
 
-The FLOWer deamon will automatically select the earliest due date from the `crontab` table. See [Link-name2](#Configuration) for the selection query.   
+The FLOWer deamon will automatically select the earliest due date from the `crontab` table. See configuration for the selection query.   
 
 # Configuration
 Crontab configuration settings are within a file called `etc/flowrc`. These descriptions are taken from `ServerGuide.pdf` manual.
@@ -13,6 +13,18 @@ Crontab configuration settings are within a file called `etc/flowrc`. These desc
 | cronstartdelay | _NUMBER 1200_ the time in tens of seconds to wait after server startup before executing cron jobs. |
 | cronrundelay | _NUMBER 20_ interval in tens of seconds between starting two cronjobs |
 | cronresched |_NUMBER 400_ the interval to use w.r.t. the current time intens of seconds when a cronjob has to be rescheduled. |
+
+## SQL Query
+Following query is defined in `om.cap`. 
+
+```SQL
+declare cron_cursor cursor for
+	select class_id, object_id, {TOCHAR}due_at, {DATESPEC}), type,
+		status, ref_class_id, ref_object_id, ident_class_id, ident_id,
+		int_val_1, int_val_2, str_val_1, str_val_2, cmd
+	from crontab
+	order by due_at;
+```
 
 # Table Definition
 
