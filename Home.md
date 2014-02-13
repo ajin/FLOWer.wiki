@@ -4,5 +4,4 @@ These tips, tricks and notes are based on my personal experience. If you have an
 
 ### Get Started
 * Internal time-based scheduler known as [Crontab](Crontab)
-* Complex relationship between case and node in [Case_Type_Basic](Case_Type_Basic)
 * [Publishes](Publishes) 
