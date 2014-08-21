@@ -6,3 +6,4 @@ These tips, tricks and notes are based on my personal experience. If you have an
 * FLOWer [Case](Case)
 * Internal time-based scheduler known as [Crontab](Crontab)
 * [Publishes](Publishes) 
+* [Coolbar](Coolbar) 
