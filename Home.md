@@ -7,3 +7,4 @@ These tips, tricks and notes are based on my personal experience. If you have an
 * Internal time-based scheduler known as [Crontab](Crontab)
 * [Publishes](Publishes) 
 * [Coolbar](Coolbar) 
+* [Query](Query/ZakenZoeker) 
