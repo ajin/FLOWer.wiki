@@ -36,7 +36,7 @@ declare cron_cursor cursor for
 | OBJECT_ID | Unique identifier of the cronjob |
 | DUE_AT | The due date and time |
 | TYPE | |
-| STATUS | So far only available status are 0 (not yet executed), 1(unknown) and 2(unknown) |
+| STATUS | So far only available status are: <br>0 - only during insert record<br>1 - forced completion on plan element (right click on plan element -> properties)<br>2 - forced completion within the plan element (sequential)(click on properties icon) |
 | REF_CLASS_ID | Unique identifier of the case type being defined |
 | REF_OBJECT_ID | Unique identifier of a case within the same case type |
 | IDENT_CLASS_ID | Reference to the [IDENT](IDENT) table |
